@@ -109,3 +109,15 @@
     <i>"Do it today, or regret it tomorrow."</i> — Maintained by <a href="https://github.com/prajwalk990"><b>prajwalk990</b></a>
   </p>
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prajwalk990/DSA-Leetcode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prajwalk990/DSA-Leetcode/tree/master/0278-first-bad-version) |
+<!---LeetCode Topics End-->
